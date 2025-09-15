@@ -10,17 +10,17 @@ description: Basic Ret2Win Chall
 
 First, We will check the program security&#x20;
 
-<figure><img src="../../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
 
 We can see that the only security flag that on is `NX` that means we overflow the stack without any problem.
 
 Next, We will use gdb to check the function and scanning the vuln.
 
-<figure><img src="../../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
 
 Given 3 function, `main` only calling `pwnme` and `ret2wi` only calling `system('/bin/cat flag.txt')` that means the vuln is located at `pwnme`.
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 As we can see here, Buffer overflow is possible since the input is bigger than the buffer.
 
@@ -32,9 +32,9 @@ As we can see here, Buffer overflow is possible since the input is bigger than t
 
 Using De Brujin Sequence
 
-<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 Alright, we got the offset which is 40.
 {% endstep %}
@@ -119,7 +119,7 @@ io.interactive()
 
 ## Flag
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Solver : [@Kurond](https://github.com/Kurosue)
