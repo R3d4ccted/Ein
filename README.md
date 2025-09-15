@@ -11,8 +11,8 @@ So this all my write ups after solving CTFs chall. Either I solved it while in a
 ## List of Content
 
 * [Broken link](broken-reference "mention")
-  * [rop](pwn/rop/ "mention")
-  * [heap.md](pwn/heap.md "mention")
+  * [Broken link](broken-reference "mention")
+  * [Broken link](broken-reference "mention")
 
 
 
