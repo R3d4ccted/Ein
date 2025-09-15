@@ -1,5 +1,5 @@
 ---
-description: Write ups and challenge explanation write
+description: Write ups and challenge explanation
 ---
 
 # CTF Write ups
